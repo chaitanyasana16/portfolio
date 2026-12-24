@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { CheckCircle2, Github, Instagram, Linkedin, Mail, MessageSquare, Phone, Send } from 'lucide-react';
+import { CheckCircle2, Github, Instagram, Linkedin, Mail, MapPin, MessageSquare, Send } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -97,22 +97,17 @@ export default function Contact({ selectedService }) {
               </div>
             </a>
 
-            <a
-              href={profile.contact.whatsapp}
-              target="_blank"
-              rel="noreferrer"
-              className="group spotlight-card flex items-center gap-4 rounded-2xl border border-[#DCD9D0] bg-white p-4 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#25D366]/70 hover:shadow-md dark:border-[#33312C] dark:bg-[#1E1D1B] dark:hover:border-[#25D366]/70"
-            >
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ECEAE4] text-[#2D6A4F] transition-colors duration-200 group-hover:bg-[#25D366] group-hover:text-white dark:bg-[#262420] dark:text-[#52B788] dark:group-hover:bg-[#25D366] dark:group-hover:text-white">
-                <Phone className="h-5 w-5 transition-transform duration-200 group-hover:scale-110 group-hover:-rotate-12" aria-hidden="true" />
+            <div className="group spotlight-card flex items-center gap-4 rounded-2xl border border-[#DCD9D0] bg-white p-4 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C2410C]/60 hover:shadow-md dark:border-[#33312C] dark:bg-[#1E1D1B] dark:hover:border-[#E06D44]/60">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ECEAE4] text-[#2D6A4F] transition-colors duration-200 group-hover:bg-[#2D6A4F] group-hover:text-white dark:bg-[#262420] dark:text-[#52B788] dark:group-hover:bg-[#52B788] dark:group-hover:text-[#141413]">
+                <MapPin className="h-5 w-5 transition-transform duration-200 group-hover:scale-110" aria-hidden="true" />
               </div>
               <div>
-                <p className="text-xs text-[#636058] dark:text-[#A39E93]">Phone / WhatsApp</p>
+                <p className="text-xs text-[#636058] dark:text-[#A39E93]">Location &amp; Timezone</p>
                 <p className="text-sm font-semibold text-[#1C1B18] dark:text-[#F2EFE9]">
-                  {profile.contact.phone}
+                  {profile.location} · IST (UTC+5:30)
                 </p>
               </div>
-            </a>
+            </div>
 
             <div className="rounded-2xl border border-[#DCD9D0] bg-white p-5 shadow-xs dark:border-[#33312C] dark:bg-[#1E1D1B]">
               <p className="text-xs font-semibold uppercase tracking-wider text-[#1C1B18] dark:text-[#F2EFE9]">

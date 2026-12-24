@@ -20,8 +20,6 @@ export const portfolioData = {
     resumeUrl: '/resume.pdf',
     contact: {
       email: 'chaitanya.sana@outlook.com',
-      phone: '+91 83744 05427',
-      whatsapp: 'https://wa.me/918374405427',
       linkedin: 'https://www.linkedin.com/in/chaitanyasana/',
       github: 'https://github.com/chaitanyasana16',
       instagram: 'https://www.instagram.com/iam.chaitanya18/',
