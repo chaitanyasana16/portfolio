@@ -62,6 +62,9 @@ export default function Contact({ selectedService }) {
     }
   };
 
+  const inputClass =
+    'w-full min-h-[44px] rounded-xl border border-[#DCD9D0] bg-[#F6F5F1] px-3.5 py-2.5 text-sm text-[#1C1B18] placeholder:text-[#636058]/70 focus:border-[#C2410C] focus:bg-white focus:outline-none dark:border-[#33312C] dark:bg-[#141413] dark:text-[#F2EFE9] dark:placeholder:text-[#A39E93]/60 dark:focus:border-[#E06D44] dark:focus:bg-[#1E1D1B]';
+
   return (
     <section id="contact" className="pt-6 pb-10 sm:pt-7 sm:pb-12">
       <div
@@ -177,7 +180,7 @@ export default function Contact({ selectedService }) {
                   value={formState.name}
                   onChange={(e) => setFormState({ ...formState, name: e.target.value })}
                   placeholder="Alex Johnson"
-                  className="w-full rounded-xl border border-[#DCD9D0] bg-[#F6F5F1] px-3.5 py-2.5 text-sm text-[#1C1B18] focus:border-[#C2410C] focus:bg-white focus:outline-none dark:border-[#33312C] dark:bg-[#141413] dark:text-[#F2EFE9] dark:focus:border-[#E06D44]"
+                  className={inputClass}
                 />
               </div>
 
@@ -195,7 +198,7 @@ export default function Contact({ selectedService }) {
                   value={formState.email}
                   onChange={(e) => setFormState({ ...formState, email: e.target.value })}
                   placeholder="alex@company.com"
-                  className="w-full rounded-xl border border-[#DCD9D0] bg-[#F6F5F1] px-3.5 py-2.5 text-sm text-[#1C1B18] focus:border-[#C2410C] focus:bg-white focus:outline-none dark:border-[#33312C] dark:bg-[#141413] dark:text-[#F2EFE9] dark:focus:border-[#E06D44]"
+                  className={inputClass}
                 />
               </div>
             </div>
@@ -211,19 +214,25 @@ export default function Contact({ selectedService }) {
                 id="contact-service"
                 value={formState.service}
                 onChange={(e) => setFormState({ ...formState, service: e.target.value })}
-                className="w-full rounded-xl border border-[#DCD9D0] bg-[#F6F5F1] px-3.5 py-2.5 text-sm text-[#1C1B18] focus:border-[#C2410C] focus:bg-white focus:outline-none dark:border-[#33312C] dark:bg-[#141413] dark:text-[#F2EFE9] dark:focus:border-[#E06D44]"
+                className={inputClass}
               >
                 {services.map((s) => (
-                  <option key={s.id} value={s.title}>
+                  <option key={s.id} value={s.title} className="bg-white text-[#1C1B18] dark:bg-[#1E1D1B] dark:text-[#F2EFE9]">
                     {s.title}
                   </option>
                 ))}
                 {selectedService &&
                   !services.some((s) => s.title === selectedService) && (
-                    <option value={selectedService}>{selectedService}</option>
+                    <option value={selectedService} className="bg-white text-[#1C1B18] dark:bg-[#1E1D1B] dark:text-[#F2EFE9]">
+                      {selectedService}
+                    </option>
                   )}
-                <option value="Full-Time / Internship Role">Full-Time / Internship Role</option>
-                <option value="General Inquiry">General Inquiry</option>
+                <option value="Full-Time / Internship Role" className="bg-white text-[#1C1B18] dark:bg-[#1E1D1B] dark:text-[#F2EFE9]">
+                  Full-Time / Internship Role
+                </option>
+                <option value="General Inquiry" className="bg-white text-[#1C1B18] dark:bg-[#1E1D1B] dark:text-[#F2EFE9]">
+                  General Inquiry
+                </option>
               </select>
             </div>
 
@@ -241,7 +250,7 @@ export default function Contact({ selectedService }) {
                 value={formState.message}
                 onChange={(e) => setFormState({ ...formState, message: e.target.value })}
                 placeholder="Tell me about your timeline, goals, or role..."
-                className="w-full rounded-xl border border-[#DCD9D0] bg-[#F6F5F1] px-3.5 py-2.5 text-sm text-[#1C1B18] focus:border-[#C2410C] focus:bg-white focus:outline-none dark:border-[#33312C] dark:bg-[#141413] dark:text-[#F2EFE9] dark:focus:border-[#E06D44]"
+                className={inputClass}
               />
             </div>
 

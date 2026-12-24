@@ -16,6 +16,11 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 4.0625rem;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
   }
 
   body {
