@@ -179,7 +179,7 @@ export default function Contact({ selectedService }) {
                   required
                   value={formState.name}
                   onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                  placeholder="Alex Johnson"
+                  placeholder="Enter your full name"
                   className={inputClass}
                 />
               </div>
@@ -197,7 +197,7 @@ export default function Contact({ selectedService }) {
                   required
                   value={formState.email}
                   onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                  placeholder="alex@company.com"
+                  placeholder="you@example.com"
                   className={inputClass}
                 />
               </div>
