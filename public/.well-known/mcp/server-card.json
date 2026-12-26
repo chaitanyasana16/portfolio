@@ -1,0 +1,62 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/sep-1649.json",
+  "name": "Chaitanya Sana Portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio and freelance engineering/DevOps showcase for Chaitanya Sana.",
+  "endpoint": "https://chaitanyasana.in/.well-known/mcp/server-card.json",
+  "transport": "webmcp",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "list_portfolio_projects",
+      "description": "List Chaitanya Sana's Web, Cloud, DevOps, and Digital Marketing projects, optionally filtered by category."
+    },
+    {
+      "name": "list_services",
+      "description": "List services offered by Chaitanya Sana along with deliverables and tools."
+    },
+    {
+      "name": "get_contact_info",
+      "description": "Retrieve Chaitanya Sana's structured email, location, availability, and social links."
+    },
+    {
+      "name": "submit_contact_inquiry",
+      "description": "Pre-fill or submit a project/hiring inquiry to Chaitanya Sana via the portfolio contact form."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://chaitanyasana.in/llms.txt",
+      "name": "LLMs Summary",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://chaitanyasana.in/index.md",
+      "name": "Portfolio Markdown",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://chaitanyasana.in/about",
+      "name": "About Page",
+      "mimeType": "text/html"
+    },
+    {
+      "uri": "https://chaitanyasana.in/contact",
+      "name": "Contact Page",
+      "mimeType": "text/html"
+    },
+    {
+      "uri": "https://chaitanyasana.in/terms",
+      "name": "Terms of Service",
+      "mimeType": "text/html"
+    }
+  ]
+}

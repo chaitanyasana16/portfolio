@@ -163,6 +163,8 @@ export default function Contact({ selectedService }) {
 
           <form
             onSubmit={handleSubmit}
+            toolname="submit_contact_inquiry"
+            tooldescription="Send a project inquiry, freelance request, or collaboration message to Chaitanya Sana"
             className="rounded-2xl border border-[#DCD9D0] bg-white p-6 shadow-xs lg:col-span-7 dark:border-[#33312C] dark:bg-[#1E1D1B]"
           >
             <div className="grid gap-4 sm:grid-cols-2">

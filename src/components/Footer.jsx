@@ -25,17 +25,33 @@ export default function Footer() {
         </div>
 
         <div className="mt-3 flex flex-col items-center justify-between gap-3 border-t border-[#DCD9D0]/70 pt-3.5 text-xs text-[#636058] sm:flex-row dark:border-[#2E2C28]/80 dark:text-[#A39E93]">
-          <p className="text-center sm:text-left">
-            © {year}{' '}
-            <strong className="font-semibold uppercase tracking-wide text-[#1C1B18] dark:text-[#F2EFE9]">
-              {profile.name}
-            </strong>
-            . Designed &amp; built with{' '}
-            <span className="text-[#C2410C] dark:text-[#E06D44]" aria-label="love">
-              ♥
-            </span>
-            .
-          </p>
+          <div className="flex flex-col items-center gap-1.5 sm:items-start">
+            <p className="text-center sm:text-left">
+              © {year}{' '}
+              <strong className="font-semibold uppercase tracking-wide text-[#1C1B18] dark:text-[#F2EFE9]">
+                {profile.name}
+              </strong>
+              . Designed &amp; built with{' '}
+              <span className="text-[#C2410C] dark:text-[#E06D44]" aria-label="love">
+                ♥
+              </span>
+              .
+            </p>
+            <nav aria-label="Footer legal and info links" className="flex flex-wrap items-center justify-center gap-3 text-[11px] sm:justify-start">
+              <a href="/about" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
+                About
+              </a>
+              <a href="/contact" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
+                Contact
+              </a>
+              <a href="/terms" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
+                Terms
+              </a>
+              <a href="/privacy" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
+                Privacy
+              </a>
+            </nav>
+          </div>
 
           <div className="flex items-center gap-2">
             <a

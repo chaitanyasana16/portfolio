@@ -1,0 +1,26 @@
+# Chaitanya Sana — Portfolio
+
+> Personal portfolio of Chaitanya Sana, a Computer Science student, Full-Stack Web Developer, Cloud & DevOps enthusiast, and Digital Marketer based in Hyderabad, India.
+
+## Key Pages
+- [Home](https://chaitanyasana.in/): Full portfolio, skills, services, projects, certifications, and contact form.
+- [About](https://chaitanyasana.in/about): Background, education at Chaitanya Deemed To Be University, and engineering focus.
+- [Contact](https://chaitanyasana.in/contact): Direct email (`chaitanya.sana@outlook.com`), social handles, and project inquiry details.
+- [Terms of Service](https://chaitanyasana.in/terms): Terms of use for this website and freelance/consulting inquiries.
+- [Privacy Policy](https://chaitanyasana.in/privacy): How contact form inquiries and minimal analytics are handled.
+
+## Machine-Readable Resources
+- [Markdown Portfolio](https://chaitanyasana.in/index.md): Token-efficient Markdown representation of the homepage.
+- [MCP Server Card](https://chaitanyasana.in/.well-known/mcp/server-card.json): SEP-1649 capability descriptor for WebMCP / browser agents.
+
+## Services Offered
+1. **Web Development**: Responsive React/Vite websites, web apps, landing pages, and e-commerce builds.
+2. **Digital Marketing**: Technical SEO, Google & Meta ads, content strategy, and analytics funnels.
+3. **Cloud Projects**: AWS/Azure/GCP hosting, S3 + CloudFront, serverless APIs, and managed databases.
+4. **DevOps & Real-Time Systems**: GitHub Actions CI/CD, Docker multi-stage builds, Kubernetes, Terraform, and WebSocket monitoring.
+
+## Contact
+- Email: `mailto:chaitanya.sana@outlook.com`
+- GitHub: https://github.com/chaitanyasana16
+- LinkedIn: https://www.linkedin.com/in/chaitanyasana/
+- Instagram: https://www.instagram.com/iam.chaitanya18/
