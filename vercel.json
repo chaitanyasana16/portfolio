@@ -14,10 +14,6 @@
         }
       ],
       "destination": "/index.md"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
     }
   ],
   "headers": [

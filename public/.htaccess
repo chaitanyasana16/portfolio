@@ -1,3 +1,5 @@
+ErrorDocument 404 /404.html
+
 <IfModule mod_mime.c>
   AddType text/markdown .md
   AddType application/json .json
@@ -33,9 +35,4 @@
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}\.html -f
   RewriteRule ^(.+?)/?$ $1.html [L]
-
-  # SPA fallback for other routes
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
 </IfModule>
