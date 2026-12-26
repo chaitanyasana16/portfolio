@@ -1,0 +1,41 @@
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddType application/json .json
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Vary "Accept"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^(index\.html)?$">
+    Header always set Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLMs Summary\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Markdown Version\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\"; title=\"MCP Server Card\""
+  </FilesMatch>
+
+  <FilesMatch "\.md$">
+    Header always set Content-Type "text/markdown; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve Markdown representation when an agent requests Accept: text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^index\.html$ /index.md [L]
+
+  # Clean URLs for static pages (/about, /contact, /terms, /privacy)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}\.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+
+  # SPA fallback for other routes
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
