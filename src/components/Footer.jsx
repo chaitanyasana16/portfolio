@@ -24,7 +24,7 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="mt-3 flex flex-col items-center justify-between gap-3 border-t border-[#DCD9D0]/70 pt-3.5 text-xs text-[#636058] sm:flex-row dark:border-[#2E2C28]/80 dark:text-[#A39E93]">
+        <div className="mt-3 flex flex-col items-center justify-between gap-3 border-t border-[#DCD9D0]/70 pt-3.5 text-xs text-[#4A4740] sm:flex-row dark:border-[#2E2C28]/80 dark:text-[#A39E93]">
           <div className="flex flex-col items-center gap-1.5 sm:items-start">
             <p className="text-center sm:text-left">
               © {year}{' '}

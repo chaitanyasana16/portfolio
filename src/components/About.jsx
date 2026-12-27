@@ -14,7 +14,7 @@ export default function About() {
         className={`reveal mx-auto max-w-6xl px-4 sm:px-6 ${isVisible ? 'is-visible' : ''}`}
       >
         <div className="mb-8">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#C2410C] dark:text-[#E06D44]">
+          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#9A3412] dark:text-[#E06D44]">
             01 / About Me
           </p>
           <h2 className="mt-1.5 font-display text-[clamp(1.2rem,2.1vw,1.7rem)] font-bold text-[#1C1B18] sm:whitespace-nowrap dark:text-[#F2EFE9]">

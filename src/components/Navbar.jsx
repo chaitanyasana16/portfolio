@@ -31,7 +31,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
                 aria-current={isActive ? 'page' : undefined}
                 className={`rounded-lg px-3 py-1.5 text-xs font-medium transition-colors lg:text-sm ${
                   isActive
-                    ? 'bg-[#ECEAE4] text-[#C2410C] dark:bg-[#262420] dark:text-[#E06D44]'
+                    ? 'bg-[#ECEAE4] text-[#9A3412] dark:bg-[#262420] dark:text-[#E06D44]'
                     : 'text-[#636058] hover:text-[#1C1B18] dark:text-[#A39E93] dark:hover:text-[#F2EFE9]'
                 }`}
               >
@@ -85,7 +85,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
                   onClick={handleNavClick}
                   className={`flex min-h-[44px] items-center rounded-lg px-4 text-sm font-medium ${
                     isActive
-                      ? 'bg-[#ECEAE4] text-[#C2410C] dark:bg-[#262420] dark:text-[#E06D44]'
+                      ? 'bg-[#ECEAE4] text-[#9A3412] dark:bg-[#262420] dark:text-[#E06D44]'
                       : 'text-[#636058] hover:bg-[#ECEAE4] dark:text-[#A39E93] dark:hover:bg-[#1E1D1B]'
                   }`}
                 >

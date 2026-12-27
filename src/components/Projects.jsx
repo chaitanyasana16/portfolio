@@ -31,7 +31,7 @@ export default function Projects({ onRequestService }) {
       >
         <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-end lg:gap-4">
           <div className="min-w-0">
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#C2410C] dark:text-[#E06D44]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#9A3412] dark:text-[#E06D44]">
               04 / Featured Projects
             </p>
             <h2 className="mt-1 font-display text-[clamp(1.25rem,2vw,1.65rem)] font-bold text-[#1C1B18] lg:whitespace-nowrap dark:text-[#F2EFE9]">
