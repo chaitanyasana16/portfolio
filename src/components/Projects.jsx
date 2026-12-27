@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { Suspense, lazy, useState } from 'react';
 import { Activity, ArrowRight, ArrowUpRight, FolderGit2, Layers, Sparkles, X } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import ArchitectureDiagram from './ArchitectureDiagram';
 import SpotlightCard from './SpotlightCard';
+
+const ArchitectureDiagram = lazy(() => import('./ArchitectureDiagram'));
 
 const CATEGORIES = ['All', 'Web', 'Cloud', 'DevOps', 'Marketing'];
 
@@ -287,10 +288,12 @@ export default function Projects({ onRequestService }) {
       )}
 
       {activeArchitectureProject && (
-        <ArchitectureDiagram
-          projectTitle={activeArchitectureProject}
-          onClose={() => setActiveArchitectureProject(null)}
-        />
+        <Suspense fallback={null}>
+          <ArchitectureDiagram
+            projectTitle={activeArchitectureProject}
+            onClose={() => setActiveArchitectureProject(null)}
+          />
+        </Suspense>
       )}
     </section>
   );
