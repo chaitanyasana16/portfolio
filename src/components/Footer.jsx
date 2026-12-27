@@ -38,11 +38,11 @@ export default function Footer() {
               .
             </p>
             <nav aria-label="Footer legal and info links" className="flex flex-wrap items-center justify-center gap-3 text-[11px] sm:justify-start">
-              <a href="/about" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
-                About
+              <a href="/about" aria-label="About Chaitanya Sana page" className="hover:text-[#9A3412] hover:underline dark:hover:text-[#E06D44]">
+                About Page
               </a>
-              <a href="/contact" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
-                Contact
+              <a href="/contact" aria-label="Contact Chaitanya Sana page" className="hover:text-[#9A3412] hover:underline dark:hover:text-[#E06D44]">
+                Contact Page
               </a>
               <a href="/terms" className="hover:text-[#C2410C] hover:underline dark:hover:text-[#E06D44]">
                 Terms

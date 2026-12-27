@@ -53,12 +53,13 @@ export default function Certifications() {
                 <span className="font-mono text-[11px] text-[#636058] dark:text-[#A39E93]">
                   {cert.credentialId}
                 </span>
-                <a
-                  href={cert.verifyUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex min-h-[44px] items-center gap-1 text-xs font-semibold text-[#C2410C] hover:underline sm:min-h-0 dark:text-[#E06D44]"
-                >
+                  <a
+                    href={cert.verifyUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Verify ${cert.name} credential`}
+                    className="inline-flex min-h-[44px] items-center gap-1 text-xs font-semibold text-[#9A3412] hover:underline sm:min-h-0 dark:text-[#E06D44]"
+                  >
                   Verify
                   <ExternalLink className="h-3 w-3" aria-hidden="true" />
                 </a>

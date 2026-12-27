@@ -43,7 +43,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-3 flex flex-col items-start gap-1.5 font-mono text-xs font-semibold tracking-wide uppercase sm:flex-row sm:flex-wrap sm:items-center sm:gap-2 sm:text-sm">
-              <span className="rounded-md bg-[#ECEAE4] px-2.5 py-1 text-[#C2410C] dark:bg-[#262420] dark:text-[#E06D44]">
+              <span className="rounded-md bg-[#ECEAE4] px-2.5 py-1 text-[#9A3412] dark:bg-[#262420] dark:text-[#E06D44]">
                 {ROLES[roleIndex]}
               </span>
               <span className="hidden text-[#A39E93] sm:inline">·</span>
